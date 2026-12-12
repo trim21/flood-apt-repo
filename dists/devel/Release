@@ -1,21 +1,21 @@
 Architectures: amd64 arm64
 Components: main
-Date: Tue, 08 Dec 2026 15:17:44 +0000
+Date: Sat, 12 Dec 2026 14:45:27 +0000
 Label: jesec
 Suite: devel
 MD5Sum:
- 2416afa69383b9d1cb4219e28f08dbb8              108 Release
- 44f035a34088d5f736215c1da340eda9              996 main/binary-amd64/Packages
- 6c04abc8bab700365f6748c88c78dd6d              998 main/binary-arm64/Packages
+ c57c4ada7de64a37af90784135f70720              108 Release
+ b0010b2df115bcf1c52dd550d0e02ff0              996 main/binary-amd64/Packages
+ 749009d9390264832e4d8720f36a81ae              998 main/binary-arm64/Packages
 SHA1:
- 58b262fe5a9c233b8fad70481758fc2f965c6df6              108 Release
- cb2ac25d62f2df6c25557684e94fcd2af1808fab              996 main/binary-amd64/Packages
- bf87adb0141e4d4dfb84d14ce91fd007899e0744              998 main/binary-arm64/Packages
+ 6c6052d988d7a06264b95dd34410462a0769efa7              108 Release
+ c90a67946b864f92d23bd13bc01dfe19643af5c4              996 main/binary-amd64/Packages
+ 36916c0f6e0645aa2cdad7a2768e1cb2a47b53ad              998 main/binary-arm64/Packages
 SHA256:
- 653d1ed01815b5f25f649bf368c52dcc11fef3553936b5b415e98bd29ac1f6d4              108 Release
- 3694f24ea6ddebc68a2ad4ee51d6831896ed814c63ca034e8d7d327c8498abb5              996 main/binary-amd64/Packages
- bbc9e9969498b28577339eb75cd3af0064a79b64659a452f28a4a9e90dec8d94              998 main/binary-arm64/Packages
+ d7868922ba7721d827e2a88e8dbd2e251b9ecafc587427db90fb2ab4f98e9e64              108 Release
+ 8a0cbaa1f44964dceaed63d7a3ea739fde19a7d1ecd2c129a013d14ac0a1036b              996 main/binary-amd64/Packages
+ d4b58e5e792ff8d81b064ae4877ea413ddd543d8614bb656f277682d1a55e637              998 main/binary-arm64/Packages
 SHA512:
- 97f55681afdbf999bee56c9833d3bb74742ef775fbbbc19c28e23f8f556e7f28a46d407c5bc68571ead9837993c982ad96433b6710e2fc405436af045264393c              108 Release
- 1c702ee1203ec195ec4b1e8a8bfb8b8c405dd5b1a804fd7bfdd2d989ff22977f5788e38f4cde4e0bb766df8d920a7127fc0ac449284cc2b8cc382771044ae3d2              996 main/binary-amd64/Packages
- fc77c41b85b48ab33a6d4142443b57e1204d4166fcb37362d46a67887885cff464a98440687d6e7db19d49bb1361039c8b564c5153a24f14836dc76bb8c0bb1d              998 main/binary-arm64/Packages
+ d9bb1d3fafe64e9c3ceff55eb963e099eba9ea64bf125e5e3a308c82075acbfec478aed6d5bf3305e7ec76e3fc17ec0b78c80c6a93749689f70bba54ce7a861c              108 Release
+ 64f2656bbab1f126e402b3546e4811a3aba00d37c693ee5490f9355c56325514ad8ce7df1d838360180a3de58c878c42297fbcedfc397760562d37380ca4ba72              996 main/binary-amd64/Packages
+ 08062b71ac3f2491d199988426545a82a8d3c18da0eea9ebe85853913e063a65d2537666b48049cb32114343c1050537f1a3f3992bcfcc306adb56bf0316a812              998 main/binary-arm64/Packages

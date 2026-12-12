@@ -2,6 +2,20 @@
   {
     "arch": "amd64",
     "filename": "flood-linux-x64.deb",
+    "package": "Package: flood\nVersion: 4.17.1-0\nArchitecture: amd64\nMaintainer: Jesse Chan <jc@linux.com>\nRecommends: mediainfo\nFilename: ./pool/main/jesec/flood/v4.17.1/flood-linux-x64.deb\nSize: 50291918\nMD5sum: 60e8c64a5bf86388b544a8cdde697146\nSHA1: 7c1ed03d7f9ab114c3ee6d00b1637168e4f96bd9\nSHA256: b506c59df267a3238d3a0401fb1e550443c770077910116007a192d158b9c612\nSection: contrib/devel\nPriority: optional\nHomepage: https://github.com/jesec/flood\nDescription: modern web user interface for various torrent clients\n\n",
+    "published_at": "2026-12-12T14:45:27+00:00",
+    "tag": "v4.17.1"
+  },
+  {
+    "arch": "arm64",
+    "filename": "flood-linux-arm64.deb",
+    "package": "Package: flood\nVersion: 4.17.1-0\nArchitecture: arm64\nMaintainer: Jesse Chan <jc@linux.com>\nRecommends: mediainfo\nFilename: ./pool/main/jesec/flood/v4.17.1/flood-linux-arm64.deb\nSize: 47637006\nMD5sum: 7c628134541627dbaca4a7bd55f827fd\nSHA1: 092bdd45dd896a0c40182ed86af4d77a7c2d7949\nSHA256: 8058383c2840d34164c14716f7d8209cd166f596b80528ab4d80e94ed9565a19\nSection: contrib/devel\nPriority: optional\nHomepage: https://github.com/jesec/flood\nDescription: modern web user interface for various torrent clients\n\n",
+    "published_at": "2026-12-12T14:45:27+00:00",
+    "tag": "v4.17.1"
+  },
+  {
+    "arch": "amd64",
+    "filename": "flood-linux-x64.deb",
     "package": "Package: flood\nVersion: 4.17.0-0\nArchitecture: amd64\nMaintainer: Jesse Chan <jc@linux.com>\nRecommends: mediainfo\nFilename: ./pool/main/jesec/flood/v4.17.0/flood-linux-x64.deb\nSize: 50179384\nMD5sum: 809348d6ab03d745628adcd98d29ee60\nSHA1: 966e89a1f746e12325b0369ef7a548a17ed72d62\nSHA256: a370c248964595632b2b3e1530f0aa3966d048c83d32e9ee93c32a0fb1a0c3da\nSection: contrib/devel\nPriority: optional\nHomepage: https://github.com/jesec/flood\nDescription: modern web user interface for various torrent clients\n\n",
     "published_at": "2026-12-08T15:17:44+00:00",
     "tag": "v4.17.0"
