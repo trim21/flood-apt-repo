@@ -1,13 +1,13 @@
 Package: flood
-Version: 4.19.0-0
+Version: 4.20.0-0
 Architecture: arm64
 Maintainer: Jesse Chan <jc@linux.com>
 Recommends: mediainfo
-Filename: ./pool/main/jesec/flood/v4.19.0/flood-linux-arm64.deb
-Size: 44722134
-MD5sum: 3249329317ff716caaf35d7dc477aaca
-SHA1: 12553e5bebdf4aef15d17aeb6777de476591a947
-SHA256: abc7116bc7359261127c9c1fd0fc4cbc032637cc51b8e57f4a910c57cd39c0ae
+Filename: ./pool/main/jesec/flood/v4.20.0/flood-linux-arm64.deb
+Size: 44722164
+MD5sum: 8cca1cb6a9cdc0b517777e1b84b0c0c7
+SHA1: 587d4fac45c545299b849fe73782bd8e88d14703
+SHA256: fbb3d911b6859634456d37c7113290eaadb746284c66ae2b40853ce3b95283a3
 Section: contrib/devel
 Priority: optional
 Homepage: https://github.com/jesec/flood

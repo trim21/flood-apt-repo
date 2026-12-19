@@ -2,6 +2,20 @@
   {
     "arch": "amd64",
     "filename": "flood-linux-x64.deb",
+    "package": "Package: flood\nVersion: 4.20.0-0\nArchitecture: amd64\nMaintainer: Jesse Chan <jc@linux.com>\nRecommends: mediainfo\nFilename: ./pool/main/jesec/flood/v4.20.0/flood-linux-x64.deb\nSize: 47377120\nMD5sum: c66925764cbf20776fd1c434e7cf3430\nSHA1: 62eb7fd2dd12d605c63923704afb6c2bf5222037\nSHA256: 319a0b4c8fc5a70f0e82fe49f6cde97ae11ad45828a54f3be2e5d505e001a730\nSection: contrib/devel\nPriority: optional\nHomepage: https://github.com/jesec/flood\nDescription: modern web user interface for various torrent clients\n\n",
+    "published_at": "2026-12-19T20:41:38+00:00",
+    "tag": "v4.20.0"
+  },
+  {
+    "arch": "arm64",
+    "filename": "flood-linux-arm64.deb",
+    "package": "Package: flood\nVersion: 4.20.0-0\nArchitecture: arm64\nMaintainer: Jesse Chan <jc@linux.com>\nRecommends: mediainfo\nFilename: ./pool/main/jesec/flood/v4.20.0/flood-linux-arm64.deb\nSize: 44722164\nMD5sum: 8cca1cb6a9cdc0b517777e1b84b0c0c7\nSHA1: 587d4fac45c545299b849fe73782bd8e88d14703\nSHA256: fbb3d911b6859634456d37c7113290eaadb746284c66ae2b40853ce3b95283a3\nSection: contrib/devel\nPriority: optional\nHomepage: https://github.com/jesec/flood\nDescription: modern web user interface for various torrent clients\n\n",
+    "published_at": "2026-12-19T20:41:38+00:00",
+    "tag": "v4.20.0"
+  },
+  {
+    "arch": "amd64",
+    "filename": "flood-linux-x64.deb",
     "package": "Package: flood\nVersion: 4.19.0-0\nArchitecture: amd64\nMaintainer: Jesse Chan <jc@linux.com>\nRecommends: mediainfo\nFilename: ./pool/main/jesec/flood/v4.19.0/flood-linux-x64.deb\nSize: 47375082\nMD5sum: 2a2b664946aeba43e57382c0a2b668a1\nSHA1: e9318659d8cf808d2ab8cf8463a27c12106e2ba3\nSHA256: e64f66d1dc9a9331b0e4257f3aba3d9ca1ca29cf3c7c71f77288dfe4513024d5\nSection: contrib/devel\nPriority: optional\nHomepage: https://github.com/jesec/flood\nDescription: modern web user interface for various torrent clients\n\n",
     "published_at": "2026-12-18T01:48:10+00:00",
     "tag": "v4.19.0"
