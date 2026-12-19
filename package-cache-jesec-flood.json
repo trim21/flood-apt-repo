@@ -2,6 +2,20 @@
   {
     "arch": "amd64",
     "filename": "flood-linux-x64.deb",
+    "package": "Package: flood\nVersion: 4.20.1-0\nArchitecture: amd64\nMaintainer: Jesse Chan <jc@linux.com>\nRecommends: mediainfo\nFilename: ./pool/main/jesec/flood/v4.20.1/flood-linux-x64.deb\nSize: 47376558\nMD5sum: 277d2a30ccb7c9d7bed80e1f15eab291\nSHA1: 242f86442e2814f52514a1f14d50b2e302b0ecae\nSHA256: a737c24c08c9024940d561a6f0f56190244397286d09c0a87acac0f7105be7f9\nSection: contrib/devel\nPriority: optional\nHomepage: https://github.com/jesec/flood\nDescription: modern web user interface for various torrent clients\n\n",
+    "published_at": "2026-12-19T20:56:11+00:00",
+    "tag": "v4.20.1"
+  },
+  {
+    "arch": "arm64",
+    "filename": "flood-linux-arm64.deb",
+    "package": "Package: flood\nVersion: 4.20.1-0\nArchitecture: arm64\nMaintainer: Jesse Chan <jc@linux.com>\nRecommends: mediainfo\nFilename: ./pool/main/jesec/flood/v4.20.1/flood-linux-arm64.deb\nSize: 44721682\nMD5sum: b0f9a04056f0a580b3396b602101cd42\nSHA1: b9d920fb0ca9d3fdfcbeee3103835b9a22534d02\nSHA256: 4d85fb8398932c7a1ae879f6412dd1f81144b983024ec333bf1e328c8c9fac6a\nSection: contrib/devel\nPriority: optional\nHomepage: https://github.com/jesec/flood\nDescription: modern web user interface for various torrent clients\n\n",
+    "published_at": "2026-12-19T20:56:11+00:00",
+    "tag": "v4.20.1"
+  },
+  {
+    "arch": "amd64",
+    "filename": "flood-linux-x64.deb",
     "package": "Package: flood\nVersion: 4.20.0-0\nArchitecture: amd64\nMaintainer: Jesse Chan <jc@linux.com>\nRecommends: mediainfo\nFilename: ./pool/main/jesec/flood/v4.20.0/flood-linux-x64.deb\nSize: 47377120\nMD5sum: c66925764cbf20776fd1c434e7cf3430\nSHA1: 62eb7fd2dd12d605c63923704afb6c2bf5222037\nSHA256: 319a0b4c8fc5a70f0e82fe49f6cde97ae11ad45828a54f3be2e5d505e001a730\nSection: contrib/devel\nPriority: optional\nHomepage: https://github.com/jesec/flood\nDescription: modern web user interface for various torrent clients\n\n",
     "published_at": "2026-12-19T20:41:38+00:00",
     "tag": "v4.20.0"
